@@ -1,0 +1,5 @@
+Esophageal cancer (EC) is a malignant tumor of the digestive tract with high incidence and poor prognosis. Early symptoms are often subtle, and many patients are diagnosed at advanced stages. Accurate tumor segmentation and survival prediction using medical imaging and clinical information can help support personalized treatment decisions and improve patient outcomes.
+
+This project is implemented using the PyTorch framework (Python 3.9) and currently contains two core code files: network.py and VS.py. The network.py file implements the core neural network architecture for medical image modeling, while VS.py focuses on feature fusion and visual module implementation. Together, they form a framework for 3D medical image modeling and analysis.
+
+The dataset includes thin-slice enhanced CT images and clinical records collected before treatment. Clinical data contain demographic information (age, gender), lifestyle factors (smoking and drinking history), tumor characteristics (TNM stage, tumor location, pathological type), treatment information, and follow-up outcomes (survival time and status).
